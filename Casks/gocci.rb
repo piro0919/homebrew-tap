@@ -1,6 +1,6 @@
 cask "gocci" do
-  version "1.1.8"
-  sha256 "d14ca9f6ab4fd44543983e3e6d8a40ad66b71f5fa0a076452c07b43f7f8f8101"
+  version "1.1.9"
+  sha256 "0912623f80c9f49fd6dbb2636e9439a377f65e3cca6adfa18dc6fb9684f16aae"
 
   url "https://github.com/piro0919/gocci/releases/download/v#{version}/Gocci-#{version}.dmg"
   name "Gocci"
