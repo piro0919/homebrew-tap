@@ -1,6 +1,6 @@
 cask "mixeen" do
-  version "0.1.0"
-  sha256 "f947941660f97c39f30fb482b5f7405111544a1de14b53e9e9d574a2ccc81027"
+  version "0.2.0"
+  sha256 "64d47040c6741db731bb52e45baf76ef59b8cef3d70ad21cd7c061d8b1a2f0c5"
 
   url "https://github.com/piro0919/mixeen/releases/download/v#{version}/Mixeen-#{version}.dmg"
   name "Mixeen"
