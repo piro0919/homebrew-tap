@@ -24,6 +24,7 @@ All of them are free, open source, and Apple Silicon only.
 | `mac-classic-player` | Keyboard-driven media player | [mac-classic-player](https://github.com/piro0919/mac-classic-player) |
 | `macopy` | Minimal clipboard history | [macopy](https://github.com/piro0919/macopy) |
 | `mekuri` | Comic reader for archives and image folders | [mekuri](https://github.com/piro0919/mekuri) |
+| `mixeen` | Sets the volume of each app separately from the menu bar | [mixeen](https://github.com/piro0919/mixeen) |
 | `nonja` | Quiet inbox for macOS notifications | [nonja](https://github.com/piro0919/nonja) |
 | `ocomenu` | Replaces Finder's context menu with one you choose the items of | [ocomenu](https://github.com/piro0919/ocomenu) |
 | `okigae` | Swaps menu bar icons for character artwork | [okigae](https://github.com/piro0919/okigae) |
